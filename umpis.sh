@@ -533,7 +533,7 @@ fi
 
 # RStudio
 if [[ "$ver" == "stretch" || "$ver" == "astra9" ]]; then
-  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7'
+  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7' 0E75B7BDD6FED4D6
   echo "deb http://cloud.r-project.org/bin/linux/debian stretch-cran35/" | tee /etc/apt/sources.list.d/r-cran.list
   apt-get update
 
@@ -546,7 +546,7 @@ if [[ "$ver" == "stretch" || "$ver" == "astra9" ]]; then
 fi
 
 if [[ "$ver" == "buster" || "$ver" == "astra10" ]]; then
-  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7'
+  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7' 0E75B7BDD6FED4D6
   echo "deb http://cloud.r-project.org/bin/linux/debian buster-cran40/" | tee /etc/apt/sources.list.d/r-cran.list
 
   if [ "$ver" == "astra10" ]; then
@@ -561,7 +561,7 @@ EOF
 fi
 
 if [ "$ver" == "bullseye" ]; then
-  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7'
+  apt-key adv --keyserver keyserver.ubuntu.com --recv-key '95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7' 0E75B7BDD6FED4D6
   echo "deb http://cloud.r-project.org/bin/linux/debian bullseye-cran40/" | tee /etc/apt/sources.list.d/r-cran.list
   apt-get update
 fi
